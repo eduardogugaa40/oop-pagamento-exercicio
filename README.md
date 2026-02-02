@@ -1,0 +1,1 @@
+Projeto simples em Java para praticar conceitos básicos de Programação Orientada a Objetos, como classes abstratas, herança, construtores, sobrescrita de métodos e polimorfismo, simulando um sistema de pagamentos com diferentes tipos (Cartão de Crédito, Pix e Boleto).
